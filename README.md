@@ -21,6 +21,31 @@ Website: [https://ping58972.github.io](https://ping58972.github.io)
 - **Site plugins/configuration:** jekyll-minifier, jekyll-sitemap, _config.yml, layouts, includes, data files, and static asset directories.
 - **Engineering skills:** responsive web design, componentized templates, asset pipelines, build automation, accessibility-aware HTML structure, documentation, and static-site deployment.
 
+## Experience
+
+The website's Experience section lists my software engineering work and my earlier career as an architectural designer.
+
+| Company | Position | Dates | Location |
+| --- | --- | --- | --- |
+| BeaconFire Inc. | Full-stack Software Developer | May 2022 – May 2025 | Newark, NJ, USA |
+| Infosys Limited | Software Engineer | Dec 2019 – May 2020 | Phoenix, AZ, USA |
+| Callison China | Senior Architectural Designer | Feb 2014 – Feb 2016 | Guangdong, China |
+| CCDI Group | Architectural Designer | Feb 2012 – Feb 2014 | Shenzhen, Guangdong, China |
+| Tianhua Architecture Planning & Engineering Limited | Architectural Designer | Sep 2010 – Feb 2012 | Shenzhen, Guangdong, China |
+
+Experience entries are stored in [`_data/experience.yml`](_data/experience.yml). Each entry has `company`, `url`, `time`, `position`, and up to four description lines (`description1` to `description4`).
+
+## Education
+
+| School | Degree | Dates |
+| --- | --- | --- |
+| University of Massachusetts Amherst | Master of Science, Computer Science | Sep 2025 – May 2027 (expected) |
+| Metropolitan State University | Bachelor of Science, Computer Science | Sep 2019 – May 2022 |
+| Century College | Associate of Science, Computer Science | Sep 2016 – Jun 2019 |
+| South China University of Technology | Bachelor of Architecture | Sep 2005 – Jun 2010 |
+
+Education entries are stored in [`_data/education.yml`](_data/education.yml). Each entry has `school`, `url`, `time`, `degree`, and optional `location` and `details` lines.
+
 ## Recently added projects
 
 These systems-programming projects were added to the Featured Projects section of the website.
