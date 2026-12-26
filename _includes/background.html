@@ -2,20 +2,33 @@
   <div class="section__title">Education</div>
   <div class="section__content">
 
-    <p>
-      Master of Science in <strong>Computer Science</strong>
-      </br>
-      Expect Graduate Year: <strong>2027</strong>
-      </br>
-      University of Massachusetts - Amherst </br>
-      Amherst, MA, USA </br>
-      <!-- <div class="project">
+    <div class="experience">
+      {% for school in site.data.education %}
+      <div class="job">
+        <div class="job__company">
+          {% if school.url != empty %}
+          <a href="{{school.url}}" target="_blank">{{school.school}}</a>
+          {% else %}
+          {{school.school}}
+          {% endif %}
+        </div>
+        <div class="job__time">{{school.time}}</div>
+        <div class="job__position">{{school.degree}}</div>
+        {% if school.location != empty or school.details != empty %}
+        <p>
+          {% if school.location != empty %}{{school.location}}{% if school.details != empty %}</br>{% endif %}{% endif %}
+          {% if school.details != empty %}{{school.details}}{% endif %}
+        </p>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <!-- <div class="project">
       <div class="project__name">
         <a href="{{site.academic_record}}" target="_blank" class="arrow-link">GPA: 3.9/4.0</a>
       </div>
     </div> -->
-    </p>
-    </br></br>
+    </br>
 
     <p><strong> CERTIFICATE </strong></p>
     {% for cert in site.data.certificates %}
