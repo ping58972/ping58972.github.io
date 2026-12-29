@@ -1,0 +1,36 @@
+<section class="section robotics-projects" id="robotics-projects" aria-labelledby="robotics-title">
+  <h2 class="section__title" id="robotics-title">Robotics Projects</h2>
+  <div class="section__content robotics-projects__content">
+    <div class="robotics-grid">
+      {% for project in site.data.robotics-projects %}
+      {% assign media_path = '/img/robotics/' | append: project.id %}
+      <article class="robotics-card" id="robotics-{{ project.id }}" aria-labelledby="title-{{ project.id }}">
+        <figure class="robotics-card__preview">
+          <video controls muted playsinline preload="none" width="720" height="450"
+            aria-labelledby="preview-{{ project.id }}"
+            poster="{{ media_path | append: '.webp' | relative_url }}">
+            <source src="{{ media_path | append: '.mp4' | relative_url }}" type="video/mp4">
+            <a href="{{ media_path | append: '.mp4' | relative_url }}">Open the demo video</a>
+          </video>
+          <figcaption id="preview-{{ project.id }}">{{ project.preview_description | escape }}</figcaption>
+        </figure>
+        <div class="robotics-card__body">
+          <h3 id="title-{{ project.id }}">{{ project.name | escape }}</h3>
+          <p class="robotics-card__description">{{ project.description | escape }}</p>
+          <p class="robotics-card__result">
+            <strong>{{ project.result | escape }}</strong>
+            <span>{{ project.result_context | escape }}</span>
+          </p>
+          <ul class="robotics-card__skills" aria-label="Key skills">
+            {% for skill in project.skills %}
+            <li>{{ skill | escape }}</li>
+            {% endfor %}
+          </ul>
+          <a class="robotics-card__github" href="{{ project.github | escape }}"
+            aria-label="{{ project.name | escape }} on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

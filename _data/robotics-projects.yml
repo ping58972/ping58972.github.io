@@ -1,0 +1,62 @@
+- id: planar-walker
+  name: 2D Walking Robot with Reinforcement Learning
+  github: https://github.com/ping58972/2d-walking-robot-with-reinforcement-learning
+  description: Trained a torque-controlled planar biped with PPO and tested how reward shaping, torso-pitch feedback, and network width affected walking.
+  skills: [Python, PyTorch, MuJoCo, Gymnasium, PPO, Reward shaping]
+  result: 2.10 m/s
+  result_context: across 10 independent eight-second simulations.
+  preview_description: Planar biped walking in MuJoCo
+
+- id: orientation
+  name: Orientation in 3D
+  github: https://github.com/ping58972/orientation-in-3d
+  description: Implemented rotation and pose utilities, then used frame-aware orientation error to steer a simulated orientation toward its target.
+  skills: [Python, NumPy, SciPy, SO(3) and SE(3), Quaternions]
+  result: 1.10 rad → 0.020 rad
+  result_context: orientation error during a feedback simulation.
+  preview_description: Rotation about world and body axes
+
+- id: numerical-ik
+  name: Jacobians and Numerical Inverse Kinematics
+  github: https://github.com/ping58972/jacobians-and-numerical-inverse-kinematics
+  description: Built a damped inverse kinematics solver for a seven-joint arm and checked its forward kinematics and Jacobians against MuJoCo.
+  skills: [Python, MuJoCo, Forward kinematics, Jacobians, Damped least squares]
+  result: 53.5% → 89.5%
+  result_context: solve rate on 200 targets when adding randomized restarts.
+  preview_description: Simulated arm converging on a target pose
+
+- id: task-space-control
+  name: Operational Space Control
+  github: https://github.com/ping58972/operational-space-control
+  description: Controlled the end effector of a redundant arm while regulating joint posture. Tested the effects of gravity compensation and feedforward.
+  skills: [Python, MuJoCo, Torque control, Null-space projection, Feedforward]
+  result: 0.62 mm
+  result_context: peak tracking error over a 12-second circular path.
+  preview_description: Circular tracking with posture control
+
+- id: learned-reaching
+  name: Learning Inverse Kinematics with Reinforcement Learning
+  github: https://github.com/ping58972/learning-inverse-kinematics-with-reinforcement-learning
+  description: Generated expert demonstrations for a seven-joint arm and used behavior cloning to initialize PPO. Compared the policy with a numerical IK baseline.
+  skills: [Python, PyTorch, MuJoCo, Behavior cloning, PPO]
+  result: 35% → 77%
+  result_context: validation success for PPO from scratch and PPO initialized with demonstrations.
+  preview_description: Learned policy (left) and numerical IK (right)
+
+- id: dynamics-simulator
+  name: Dynamics Simulator
+  github: https://github.com/ping58972/dynamics-simulator
+  description: Implemented numerical integration, constraint stabilization, and frictional contact. Checked the simulator against MuJoCo.
+  skills: [Python, MuJoCo, RK4, Baumgarte stabilization, Contact dynamics]
+  result: 54.0 mm → 0.31 mm
+  result_context: peak tool drift with pin constraint stabilization.
+  preview_description: Pinned arm without and with stabilization
+
+- id: walking-mpc
+  name: "Locomotion Control: Walking with Model Predictive Control"
+  github: https://github.com/ping58972/locomotion-control-walking-with-model-predictive-control
+  description: Built a controller that plans contact forces and tracks swing-foot trajectories for a simulated 40 kg humanoid.
+  skills: [Python, MuJoCo, Nonlinear MPC, OSQP, Gait planning]
+  result: 0.393 m/s
+  result_context: at a 0.40 m/s command, with an 8.6 ms median MPC solve time.
+  preview_description: Humanoid walking with alternating foot support

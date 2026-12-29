@@ -1,0 +1,166 @@
+.robotics-projects,
+.intro__robotics-link {
+  --robotics-accent: #075da8;
+}
+
+.robotics-projects {
+  --robotics-heading: #192937;
+  --robotics-muted: #4b6073;
+  --robotics-border: #d7e1eb;
+  --robotics-surface: #fff;
+  --robotics-result: #eff6fd;
+  --robotics-skill: #f1f5f9;
+  scroll-margin-top: 1.5rem;
+}
+
+body.night .robotics-projects,
+body.night .intro__robotics-link {
+  --robotics-accent: #9ccfff;
+}
+
+body.night .robotics-projects {
+  --robotics-heading: #f4f7fb;
+  --robotics-muted: #bdcbdc;
+  --robotics-border: #3b4b61;
+  --robotics-surface: #202a3a;
+  --robotics-result: #263c55;
+  --robotics-skill: #293647;
+}
+
+.intro__robotics-link,
+body.night .intro__robotics-link {
+  align-self: flex-start;
+  color: var(--robotics-accent);
+  text-underline-offset: 0.25em;
+}
+
+.intro__robotics-link:hover,
+.robotics-card__github:hover {
+  text-decoration: underline;
+}
+
+.intro__robotics-link:focus-visible,
+.robotics-card a:focus-visible,
+.robotics-card video:focus-visible {
+  outline: 2px solid var(--robotics-accent);
+  outline-offset: 3px;
+}
+
+.robotics-projects .section__title {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--robotics-accent);
+  font-size: 1rem;
+}
+
+.robotics-projects .robotics-projects__content {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.robotics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.robotics-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--robotics-border);
+  border-radius: 0.8rem;
+  background: var(--robotics-surface);
+  scroll-margin-top: 1.5rem;
+}
+
+.robotics-card__preview {
+  margin: 0;
+}
+
+.robotics-card__preview video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  border-radius: 0.75rem 0.75rem 0 0;
+  background: #1d3348;
+}
+
+.robotics-card__preview figcaption {
+  padding: 0.45rem 1rem 0;
+  color: var(--robotics-muted);
+  font-size: 0.8rem;
+}
+
+.robotics-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem 1.05rem;
+}
+
+.robotics-card h3 {
+  margin: 0;
+  color: var(--robotics-heading);
+  font-size: 1.18rem;
+  line-height: 1.28;
+}
+
+.robotics-card .robotics-card__description,
+.robotics-card .robotics-card__result {
+  margin: 0;
+  color: var(--robotics-muted);
+  font-size: 0.91rem;
+}
+
+.robotics-card .robotics-card__result {
+  display: grid;
+  gap: 0.13rem;
+  margin-top: auto;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.45rem;
+  background: var(--robotics-result);
+}
+
+.robotics-card .robotics-card__result strong {
+  color: var(--robotics-accent);
+  font-size: 1.14rem;
+  line-height: 1.2;
+}
+
+.robotics-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.robotics-card__skills li {
+  padding: 0.18rem 0.5rem;
+  border: 1px solid var(--robotics-border);
+  border-radius: 0.4rem;
+  background: var(--robotics-skill);
+  color: var(--robotics-heading);
+  font-size: 0.75rem;
+}
+
+.robotics-card .robotics-card__github,
+body.night .robotics-card .robotics-card__github {
+  align-self: flex-start;
+  color: var(--robotics-accent);
+  font-size: 0.92rem;
+  text-underline-offset: 0.25em;
+}
+
+@media (max-width: 768px) {
+  .robotics-projects .robotics-projects__content {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .robotics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
