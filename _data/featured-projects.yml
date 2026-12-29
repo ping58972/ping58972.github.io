@@ -1,3 +1,54 @@
+- name: Image Classification from Scratch
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/image-classification-from-scratch
+  description: Implemented k-nearest neighbors, SVM, softmax, and a two-layer neural network in NumPy. The network using HOG and HSV features reached 56.2% accuracy on a 1,000-image CIFAR-10 test subset.
+  used:
+    - thing: Python
+    - thing: NumPy
+    - thing: Manual Backpropagation
+    - thing: HOG and HSV Features
+    - thing: Gradient Checking
+
+- name: Deep Networks and CNNs
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/deep-networks-and-cnns
+  description: Implemented neural-network layers and gradients in NumPy, then trained a regularized CNN in PyTorch. The CNN reached 73.68% accuracy on all 10,000 CIFAR-10 test images.
+  used:
+    - thing: NumPy
+    - thing: PyTorch
+    - thing: Convolutional Networks
+    - thing: Batch Normalization
+    - thing: Dropout
+    - thing: AdamW
+
+- name: Transformer Captioning, SimCLR, and Style Transfer
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/transformer-captioning-simclr-style-transfer
+  description: Built a Transformer captioner for COCO image features, a SimCLR image encoder, and SqueezeNet-based style transfer. The captioner matched all nine displayed synthetic captions, and the style-transfer objective fell 93% over 80 steps.
+  used:
+    - thing: PyTorch
+    - thing: Transformer Attention
+    - thing: COCO
+    - thing: Contrastive Learning
+    - thing: ResNet
+    - thing: Neural Style Transfer
+
+- name: Music Mood Classification
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/music-mood-classification
+  description: Built Colab experiments for a team project that classifies five music moods and uses predictions to drive visuals. A 2,533-parameter log-mel CNN reached 56.68% validation accuracy and 0.5645 macro-F1 in song-grouped cross-validation.
+  used:
+    - thing: PyTorch
+    - thing: librosa
+    - thing: Log-Mel Spectrograms
+    - thing: CNN Ablations
+    - thing: Grouped Cross-Validation
+    - thing: Google Colab
+
 - name: Triton Robot Symbol Search and Recognition
   url: ""
   client_code: ""
