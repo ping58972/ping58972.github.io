@@ -1,3 +1,125 @@
+- name: Information Retrieval Metrics
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/information-retrieval-metrics
+  description: >-
+    Built a Python tool that evaluates ranked search results using six metrics,
+    including graded nDCG, MRR, and MAP. On five sample queries, the catalog
+    baseline and intent-based ranking scored 0.412 and 0.791 mean nDCG@3.
+  used:
+    - thing: Python
+    - thing: Search Evaluation
+    - thing: Ranking Metrics
+    - thing: Relevance Judgments
+    - thing: Unit Testing
+
+- name: Text Processing and Indexing
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/text-processing-and-indexing
+  description: >-
+    Built a lexical search engine with Unicode tokenization, an inverted index,
+    and three ranking methods. On 576 synthetic articles, delta and variable-byte
+    encoding reduced posting payload size by 74.9% and preserved every posting.
+  used:
+    - thing: Python
+    - thing: Inverted Indexes
+    - thing: Data Compression
+    - thing: BM25
+    - thing: TF-IDF
+    - thing: Query Likelihood
+
+- name: Relevance Models
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/relevance-models
+  description: >-
+    Implemented RM1 and RM3 to expand maintenance searches from initially
+    retrieved documents. Across four example queries, RM1 and RM3 scored 0.953
+    and 0.933 mean nDCG@5, compared with 0.582 for query likelihood.
+  used:
+    - thing: Python
+    - thing: Query Expansion
+    - thing: Pseudo-Relevance Feedback
+    - thing: Dirichlet Smoothing
+    - thing: RM1 and RM3
+
+- name: Learning to Rank
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/learning-to-rank
+  description: >-
+    Trained a LambdaMART ranker on lexical and document features for service
+    search. Across 17 held-out synthetic query groups, it reached 0.813 mean
+    nDCG@3, compared with 0.317 for TF-IDF and 0.167 for BM25.
+  used:
+    - thing: LightGBM
+    - thing: LambdaMART
+    - thing: scikit-learn
+    - thing: Feature Engineering
+    - thing: Grouped Evaluation
+
+- name: Neural Information Retrieval
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/neural-information-retrieval
+  description: >-
+    Trained a PyTorch bi-encoder and compared exact and approximate FAISS search
+    on 320 synthetic items. Probing one inverted list retained 93.8% of exact
+    top-10 neighbors and reduced median CPU search time from 29.5 to 8.5 µs
+    per batch of 16 encoded queries.
+  used:
+    - thing: PyTorch
+    - thing: FAISS
+    - thing: Bi-Encoders
+    - thing: Cosine Triplet Loss
+    - thing: Approximate Nearest Neighbors
+
+- name: Retrieval-Augmented Generation
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/retrieval-augmented-generation
+  description: >-
+    Built a local question-answering pipeline with BM25, FAISS, and FLAN-T5.
+    With one BM25 passage, it answered 9 of 9 fictional handbook questions
+    exactly, compared with 0 of 9 without retrieved context.
+  used:
+    - thing: Hugging Face Transformers
+    - thing: PyTorch
+    - thing: BM25
+    - thing: FAISS
+    - thing: ROUGE-L
+
+- name: TextRank
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/textrank
+  description: >-
+    Extracted keywords with weighted PageRank on a sparse term co-occurrence
+    graph. Across three labeled passages, TextRank reached 0.800 mean
+    precision@5, compared with 0.733 for term frequency.
+  used:
+    - thing: Python
+    - thing: SciPy Sparse Matrices
+    - thing: NetworkX
+    - thing: PageRank
+    - thing: Keyword Extraction
+
+- name: Collaborative Recommender Systems
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/collaborative-recommender-systems
+  description: >-
+    Trained a matrix factorization model for a simulated workshop library.
+    On 420 held-out ratings, the regularized model reached 0.503 RMSE,
+    compared with 0.993 for a smoothed item-mean baseline.
+  used:
+    - thing: PyTorch
+    - thing: Collaborative Filtering
+    - thing: Matrix Factorization
+    - thing: L2 Regularization
+    - thing: Recommender Evaluation
+
 - name: Spark-Based Molecular Data Processing Pipeline
   url: ""
   client_code: ""
