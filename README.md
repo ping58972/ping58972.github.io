@@ -61,7 +61,33 @@ The website's Skills section groups my skills into ten categories. Skills added 
 - **Architectural design (new):** **parametric design**, **BIM**, **facade design**, **construction drawings**, **Revit**, **Rhino**, **Grasshopper**, **AutoCAD**
 - **Soft skills (new):** **adaptability**, **creative problem-solving**, **critical thinking**, **clear communication**, **cross-cultural collaboration**
 
-Skills are stored in [`_data/skills.yml`](_data/skills.yml), with one list per category. The template [`_includes/skills.html`](_includes/skills.html) shows the first seven categories in one row and Robotics, Architectural Design, and Soft Skills in a second row.
+Skills are stored in [`_data/skills.yml`](_data/skills.yml), with one list per category. The template [`_includes/skills.html`](_includes/skills.html) shows the first seven categories in one group and Robotics, Architectural Design, and Soft Skills in a second group. See [Responsive layout](#responsive-layout) for how the columns change with screen width.
+
+## Resume
+
+The current resume is [`NalongsoneDanddank_Resume.pdf`](NalongsoneDanddank_Resume.pdf), updated in January 2027. The website's **View My Resume** link comes from `resume` in [`_config.yml`](_config.yml) and points to the copy on the `gh-pages` branch:
+
+https://github.com/ping58972/ping58972.github.io/blob/gh-pages/NalongsoneDanddank_Resume.pdf
+
+To publish a new resume, replace the PDF with a file of the **same name**, commit it to `main`, and deploy so that `gh-pages` gets the new copy. The link does not need to change.
+
+## Responsive layout
+
+The site has no horizontal page scrolling at any width from 320px to 1600px.
+
+| Screen width | Skills layout |
+| --- | --- |
+| 1380px and wider | One row of seven categories; the Skills content area is 780px wide instead of the default 650px |
+| 901px – 1379px | Grid of 4 columns |
+| 631px – 900px | Grid of 3 columns |
+| 630px and narrower | Grid of 2 columns; category headings are slightly smaller at 360px and below |
+
+Other phone fixes:
+
+- **Project titles** wrap onto more than one line instead of running past the screen edge. The GitHub icon follows the last word of the title.
+- **Intro photo:** on screens 360px and narrower, the left margin of the profile photo is 50px instead of 150px, so the photo fits.
+
+The Skills breakpoints are in [`_scss/partials/_skills.scss`](_scss/partials/_skills.scss), the project title rule is in [`_scss/partials/_other-projects.scss`](_scss/partials/_other-projects.scss), and the intro photo rule is in [`_scss/partials/_intro.scss`](_scss/partials/_intro.scss).
 
 ## Recently added projects
 
@@ -88,6 +114,14 @@ Build the site:
 
 ```bash
 npm run build
+```
+
+### Styles
+
+Edit the Sass files in [`_scss/`](_scss), not [`css/main.css`](css/main.css). The `sass` Gulp task ([`build/sass.js`](build/sass.js)) compiles `_scss/main.scss` with Sass, Autoprefixer (`last 2 versions`), and CleanCSS, and writes the result to `css/main.css`. Commit the rebuilt `css/main.css` together with the Sass change, because the website loads the compiled file.
+
+```bash
+npx gulp sass
 ```
 
 Deploy the generated Jekyll site:
