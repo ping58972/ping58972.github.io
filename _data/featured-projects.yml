@@ -423,7 +423,7 @@
 #     - thing: AWS S3
 #     - thing: AWS EFS
 #     - thing: GCP
-#     - thing: GCP Compute-Egnine
+#     - thing: GCP Compute-Engine
 #     - thing: GCP Cloud-SQL
 
 # - name: Predict Profits and Prices
@@ -438,7 +438,7 @@
 #     - thing: Linear Regression Algorithm
 #     - thing: Machine Learning
 #     - thing: Python
-#     - thing: Numpy
+#     - thing: NumPy
 #     - thing: Jupyter
 
 # - name: Clinic Management

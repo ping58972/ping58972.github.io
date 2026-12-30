@@ -17,8 +17,8 @@ frameworks:
   - item: Spring-Cloud
   - item: Hibernate
   - item: JPA
-  - item: Numpy
-  - item: Panda
+  - item: NumPy
+  - item: Pandas
   - item: Django
   - item: React
   - item: Redux
@@ -33,7 +33,7 @@ cloudComputing_bigData:
   - item: -S3, EBS, EFS,
   - item: -RDS, DynamoDB.
   - item: "GCP:"
-  - item: -Compute-Egnine,
+  - item: -Compute-Engine,
   - item: -Cloud-Storage,
   - item: -Cloud-SQL,
   - item: -Filestore.
@@ -43,7 +43,7 @@ cloudComputing_bigData:
   - item: Docker
   - item: Containerization
   - item: Hadoop
-  - item: Map-reduce
+  - item: MapReduce
 
 machineLearning_deepLearning:
   - item: "Supervised:"
@@ -66,7 +66,7 @@ machineLearning_deepLearning:
 
 tools_networking:
   - item: Linux, Bash, Vim
-  - item: Git, Github
+  - item: Git, GitHub
   - item: Postman
   - item: Maven, Jenkins
   - item: Webpack, Gulp
@@ -74,21 +74,21 @@ tools_networking:
   - item: Distributed-System
   - item: Micro-services
   - item: Web-services
-  - item: Restful-API
+  - item: RESTful-API
   - item: Socket, HTTP
   - item: TCP, UDP, IP.
 
 dataStruc_algorithm:
-  - item: BTS, DFS, BFS
+  - item: BST, DFS, BFS
   - item: Trees, Graph
   - item: Hash-Table
   - item: Linked-List
-  - item: Stacks, Queus
+  - item: Stacks, Queues
   - item: Recursion
   - item: Dynamic-Prog
   - item: Greedy-Alg
   - item: Informed-Search
-  - item: Uniformaed-Search
+  - item: Uninformed-Search
   - item: Genetic-Alg
   - item: NP-Complete
   - item: Bellman-Ford's-Alg
@@ -96,13 +96,13 @@ dataStruc_algorithm:
   - item: All-Pairs-Shortest-Path
 
 ai_tools:
-  - item: CodeX
+  - item: Codex
   - item: Claude Code
   - item: DeepSeek
   - item: Kimi
   - item: OpenClaw
   - item: Harness
-  - item: N8N
+  - item: n8n
   - item: LangChain
   - item: LangGraph
   - item: LangFlow

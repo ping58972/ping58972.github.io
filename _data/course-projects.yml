@@ -58,7 +58,7 @@
     - thing: AWS S3
     - thing: AWS EFS
     - thing: GCP 
-    - thing: GCP Compute-Egnine
+    - thing: GCP Compute-Engine
     - thing: GCP Cloud-SQL
 
 - name: Grocery Store Application

@@ -30,7 +30,7 @@
   used:
     - thing: Python
     - thing: Logistic Regression with a Neural Network
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 - name: Identify Cat Picture By DNN
@@ -41,7 +41,7 @@
   used:
     - thing: Python
     - thing: Deep Neural Network
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 - name: Identify Hand Number by CNN
@@ -54,7 +54,7 @@
   used:
     - thing: Python
     - thing: Convolutional Neural Networks
-    - thing: Numpy
+    - thing: NumPy
     - thing: TensorFlow
 
 - name: Identify Hand Number by RN
@@ -67,7 +67,7 @@
   used:
     - thing: Python
     - thing: Residual Networks,
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 - name: Autonomous driving - Car detection
@@ -82,7 +82,7 @@
   used:
     - thing: Python
     - thing: YOLO model
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 # - name: Planar Data Classification
@@ -97,7 +97,7 @@
 #   used:
 #     - thing: Python
 #     - thing: Classification with one hidden layer
-#     - thing: Numpy
+#     - thing: NumPy
 #     - thing: Jupyter
 
 - name: Face Recognition
@@ -111,7 +111,7 @@
     - thing: Python
     - thing: Face Verification
     - thing: Face Recognition
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 - name: Deep Learning & Art
@@ -123,7 +123,7 @@
   used:
     - thing: Python
     - thing: Neural Style Transfer
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 # - name: Emojify
@@ -137,7 +137,7 @@
 #   used:
 #     - thing: Python
 #     - thing: Sequence Models
-#     - thing: Numpy
+#     - thing: NumPy
 #     - thing: Jupyter
 
 - name: Building Deep Neural Network
@@ -150,7 +150,7 @@
   used:
     - thing: Python
     - thing: Classification with one hidden layer
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 
 - name: Jazz Solo with LSTM
@@ -162,7 +162,7 @@
   used:
     - thing: Python
     - thing: LSTM Network
-    - thing: Numpy
+    - thing: NumPy
     - thing: Jupyter
 # - name: Predict Profits and Prices
 #   url: ""
@@ -175,7 +175,7 @@
 #   used:
 #     - thing: Linear Regression Algorithm
 #     - thing: Python
-#     - thing: Numpy
+#     - thing: NumPy
 #     - thing: Jupyter
 
 # - name: Predict Student Admitted & Microchips Quality
@@ -190,5 +190,5 @@
 #   used:
 #     - thing: Logistic Regression Algorithm
 #     - thing: Python
-#     - thing: Numpy
+#     - thing: NumPy
 #     - thing: scipy
