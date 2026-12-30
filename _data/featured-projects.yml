@@ -1,3 +1,79 @@
+- name: "Robotics Rollout Analyzer"
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/rust-rollout-analyzer
+  description: >-
+    A Rust CLI that compares get-up experiment logs and reports episode success, time to stand, and joint torque saturation.
+    Across six synthetic episodes, the 50 N·m fixture showed 1/3 successes and four knee saturation events in failed episodes. The 80 N·m fixture showed 3/3 successes.
+  used:
+    - thing: "Rust"
+    - thing: "Clap"
+    - thing: "Serde"
+    - thing: "CSV"
+    - thing: "Robotics Telemetry"
+    - thing: "Streaming Aggregation"
+
+- name: "Persistent Rust Job Queue"
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/rust-persistent-job-queue
+  description: >-
+    A loopback HTTP service that runs bounded background jobs and recovers interrupted work from SQLite.
+    A process-kill test completed 4/4 jobs after restart, retried the two interrupted jobs, and returned HTTP 429 when the queue was full.
+  used:
+    - thing: "Rust"
+    - thing: "Tokio"
+    - thing: "Axum"
+    - thing: "SQLite"
+    - thing: "REST API"
+    - thing: "Concurrency"
+    - thing: "Recovery Testing"
+
+- name: "Parallel Mountain Car RL"
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/rust-parallel-rl
+  description: >-
+    A reproducible Rust experiment that trains tabular Sarsa agents on Mountain Car across independent random seeds.
+    Sarsa reached the goal in 30/160 capped evaluations versus 0/160 for a random policy. Learning curves matched byte for byte across 1 and 4 workers.
+  used:
+    - thing: "Rust"
+    - thing: "Rayon"
+    - thing: "Reinforcement Learning"
+    - thing: "Sarsa"
+    - thing: "Benchmarking"
+    - thing: "Reproducibility"
+
+- name: "Rust Append-Only Key-Value Store"
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/rust-mini-kv
+  description: >-
+    An append-only Rust database with a binary log, in-memory index, CRC32 checks, and torn-tail recovery.
+    Replayed 1,100 writes and deletes, restored all 900 expected keys, and removed a three-byte torn tail in the recovery demo.
+  used:
+    - thing: "Rust"
+    - thing: "Binary Formats"
+    - thing: "Storage Engines"
+    - thing: "CRC32"
+    - thing: "File I/O"
+    - thing: "Crash Recovery"
+
+- name: "Tiny Rust Autodiff Engine"
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/rust-tiny-autodiff
+  description: >-
+    A Rust reverse-mode autodiff engine with an operator-overloaded scalar graph and a two-layer network trained on XOR.
+    Solved all four XOR cases. Across nine parameters, the maximum absolute difference from a central finite-difference check was 4.994 × 10⁻¹².
+  used:
+    - thing: "Rust"
+    - thing: "Lifetimes"
+    - thing: "Operator Overloading"
+    - thing: "Automatic Differentiation"
+    - thing: "Backpropagation"
+    - thing: "Numerical Testing"
+
 - name: Information Retrieval Metrics
   url: ""
   client_code: ""
