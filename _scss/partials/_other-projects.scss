@@ -4,6 +4,13 @@
     margin-bottom: 50px;
     &__name {
       margin-bottom: 10px;
+      // Long titles wrap instead of running past the screen on phones;
+      // the GitHub icon follows the last word.
+      .server-github-link,
+      .client-github-link,
+      .arrow-link {
+        white-space: normal;
+      }
     }
     p {
       font-size: 0.9rem;

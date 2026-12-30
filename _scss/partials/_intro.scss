@@ -61,6 +61,11 @@
             background-size: 100%;
             background-repeat: no-repeat;
             margin-left: 150px;
+            // The 150px photo plus a 150px margin is wider than the
+            // smallest phones.
+            @include small-mobile {
+                margin-left: 50px;
+            }
             // margin-top: 300px;
             // top: 1000px;
             // bottom: 100px;
