@@ -1,3 +1,16 @@
+- name: Spark-Based Molecular Data Processing Pipeline
+  url: ""
+  client_code: ""
+  server_code: https://github.com/ping58972/Spark-Based-Molecular-Data-Processing-Pipeline-A-Systems-Analysis-on-the-QMugs-Dataset
+  description: Compared PySpark and NumPy/Pandas pipelines for resampling and aggregating molecular spectra. On 10,000 synthetic conformers, Spark caching reduced median repeat-query latency from 101 ms to 39 ms (2.6× faster). Filtered reads took 3.1 ms with Parquet and 267 ms with CSV.
+  used:
+    - thing: Python
+    - thing: Apache Spark (PySpark)
+    - thing: NumPy
+    - thing: Pandas
+    - thing: Apache Parquet
+    - thing: Performance Benchmarking
+
 - name: Image Classification from Scratch
   url: ""
   client_code: ""
