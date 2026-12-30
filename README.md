@@ -46,6 +46,23 @@ Experience entries are stored in [`_data/experience.yml`](_data/experience.yml).
 
 Education entries are stored in [`_data/education.yml`](_data/education.yml). Each entry has `school`, `url`, `time`, `degree`, and optional `location` and `details` lines.
 
+## Skills
+
+The website's Skills section groups my skills into ten categories. Skills added with the January 2027 resume update are marked in **bold**.
+
+- **AI tools:** Codex, Claude Code, DeepSeek, Kimi, OpenClaw, Harness, n8n, LangChain, LangGraph, LangFlow, ComfyUI, **OpenAI API**
+- **Languages:** Java, Python, C/C++, **C#**, **Rust**, JavaScript, SQL, HTML/CSS/Sass, JSON, object-oriented programming, design patterns, parallel and multithreaded programming
+- **Algorithms and data structures:** BFS, DFS, trees, graphs, hash tables, linked lists, stacks, queues, recursion, dynamic programming, greedy algorithms, informed and uninformed search, genetic algorithms, NP-completeness, Bellman-Ford, Dijkstra, all-pairs shortest paths
+- **Frameworks:** Spring Boot, Spring Cloud, Hibernate, JPA, NumPy, pandas, Django, React, Redux, React Native, Angular, Node.js
+- **Cloud computing and big data:** AWS (IAM, VPC, ELB, EC2, Lambda, S3, EBS, EFS, RDS, DynamoDB), GCP (Compute Engine, Cloud Storage, Cloud SQL, Filestore), MongoDB, MySQL, **SQLite**, Docker, Hadoop, MapReduce
+- **Machine learning and deep learning:** linear and logistic regression, neural networks, CNNs, PyTorch, TensorFlow, Keras, **JAX**, **Transformers**, **self-attention**, **reinforcement learning (PPO)**, **SimCLR**, **RealNVP**, **diffusion models (DDPM)**
+- **Tools and networking:** Linux, Bash, Vim, Git, GitHub, Postman, Maven, Jenkins, Webpack, Gulp, JUnit, Mockito, distributed systems, microservices, web services, RESTful APIs, sockets, HTTP, TCP/UDP/IP
+- **Robotics (new):** **ROS 2**, **MuJoCo**, **Gazebo**, **LiDAR**, **particle filters**
+- **Architectural design (new):** **parametric design**, **BIM**, **facade design**, **construction drawings**, **Revit**, **Rhino**, **Grasshopper**, **AutoCAD**
+- **Soft skills (new):** **adaptability**, **creative problem-solving**, **critical thinking**, **clear communication**, **cross-cultural collaboration**
+
+Skills are stored in [`_data/skills.yml`](_data/skills.yml), with one list per category. The template [`_includes/skills.html`](_includes/skills.html) shows the first seven categories in one row and Robotics, Architectural Design, and Soft Skills in a second row.
+
 ## Recently added projects
 
 These systems-programming projects were added to the Featured Projects section of the website.
