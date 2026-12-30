@@ -1,20 +1,51 @@
+// Seven skill columns need about 770px without breaking words, so the
+// Skills content is wider than the default 650px. Screens narrower than
+// 1380px leave less room than that, so the columns switch to a grid of
+// 4, then 3, then 2 columns.
+$skills-one-row-min: 1380px;
+// Four columns are too narrow for the longest headings below this width.
+$skills-three-columns-max: 900px;
+
 .skills {
+  .section__content {
+    max-width: 780px;
+  }
   .skillz {
     display: flex;
     justify-content: space-between;
+    @media screen and (max-width: #{$skills-one-row-min - 1px}) {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-gap: 25px 20px;
+    }
+    @media screen and (max-width: #{$skills-three-columns-max}) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
     @include weird-medium {
-      flex-wrap: wrap;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-gap: 25px 5px;
+    }
+    &--second-row {
+      margin-top: 40px;
+      @media screen and (max-width: #{$skills-one-row-min - 1px}) {
+        margin-top: 25px;
+      }
     }
     &__category {
-      @include weird-medium {
-        width: 47%;
-        margin-right: 5px;
-        margin-bottom: 25px;
+      @media screen and (max-width: #{$skills-one-row-min - 1px}) {
+        min-width: 0;
+        overflow-wrap: break-word;
       }
       &__label {
         font-weight: 700;
         color: $black;
         text-transform: uppercase;
+        @include small-mobile {
+          font-size: 0.9rem;
+        }
+        @include tiny-mobile {
+          font-size: 0.85rem;
+        }
       }
       &__item {
         margin: 3px 0;
