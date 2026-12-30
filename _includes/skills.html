@@ -74,5 +74,31 @@
         </ul>
       </div> {% endcomment %}
     </div>
+    <div class="skillz skillz--second-row" style="margin-top: 40px;">
+      <div class="skillz__category">
+        <div class="skillz__category__label">Robotics</div>
+        <ul>
+          {% for thing in site.data.skills.robotics %}
+          <li class="skillz__category__item">{{thing.item}}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="skillz__category">
+        <div class="skillz__category__label">Architectural Design</div>
+        <ul>
+          {% for thing in site.data.skills.architectural_design %}
+          <li class="skillz__category__item">{{thing.item}}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="skillz__category">
+        <div class="skillz__category__label">Soft Skills</div>
+        <ul>
+          {% for thing in site.data.skills.soft_skills %}
+          <li class="skillz__category__item">{{thing.item}}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
   </div>
 </section>

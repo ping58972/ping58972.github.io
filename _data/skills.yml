@@ -2,6 +2,8 @@ languages:
   - item: Java
   - item: Python
   - item: C/C++
+  - item: C#
+  - item: Rust
   - item: JavaScript
   - item: Object-Oriented-Prog
   - item: Design Patterns
@@ -37,6 +39,7 @@ cloudComputing_bigData:
   - item: -Filestore.
   - item: MongoDB
   - item: MySQL
+  - item: SQLite
   - item: Docker
   - item: Containerization
   - item: Hadoop
@@ -52,6 +55,14 @@ machineLearning_deepLearning:
   - item: PyTorch
   - item: TensorFlow
   - item: Keras
+  - item: JAX
+  - item: Transformers
+  - item: Self-Attention
+  - item: Reinforcement-Learning
+  - item: PPO
+  - item: SimCLR
+  - item: RealNVP
+  - item: Diffusion (DDPM)
 
 tools_networking:
   - item: Linux, Bash, Vim
@@ -96,3 +107,28 @@ ai_tools:
   - item: LangGraph
   - item: LangFlow
   - item: ComfyUI
+  - item: OpenAI API
+
+robotics:
+  - item: ROS 2
+  - item: MuJoCo
+  - item: Gazebo
+  - item: LiDAR
+  - item: Particle Filter
+
+architectural_design:
+  - item: Parametric Design
+  - item: BIM
+  - item: Facade Design
+  - item: Construction Drawings
+  - item: Revit
+  - item: Rhino
+  - item: Grasshopper
+  - item: AutoCAD
+
+soft_skills:
+  - item: Adaptability
+  - item: Creative Problem-Solving
+  - item: Critical Thinking
+  - item: Clear Communication
+  - item: Cross-Cultural Collaboration
